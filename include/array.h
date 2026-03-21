@@ -7,7 +7,7 @@
  * NOTE:
  * Is not cross-platform due to _ARR_SMUL implementation
  * requiring GCC/Clang-only statement expressions. If
- * that is ever a concern, replace macro with an explicit
+ * that is ever a concern, replace _ARR_SMUL macro with an explicit
  * function-based alternative.
  */
 
